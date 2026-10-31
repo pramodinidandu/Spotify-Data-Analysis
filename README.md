@@ -1,4 +1,4 @@
-# Spotify Data Analysis Dashboard 🎵
+# Spotify Data Analysis🎵
 
 This is my first data analytics project. I built an interactive dashboard using Power BI to explore what makes a song popular on Spotify — looking at things like how energetic or danceable a song is, which genres perform best, and which artists consistently score high in popularity.
 
